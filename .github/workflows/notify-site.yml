@@ -1,0 +1,17 @@
+name: Notify site to rebuild
+
+on:
+  push:
+    branches: [main]  
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger site rebuild
+        run: |
+          curl -fsS -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer ${{ secrets.SITE_REBUILD_TOKEN }}" \
+            https://api.github.com/repos/mrsmusogi/miranda-w-mungai/dispatches \
+            -d '{"event_type":"posts-updated","client_payload":{"sha":"${{ github.sha }}"}}'
