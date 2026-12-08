@@ -7,7 +7,7 @@ title: documentaries
 date: 2026-06-10
 published: true
 ---
-## documenting everyday life
+## (inter)personal documentaries
 
 #### thinking about:
 - meticulous attention paid to the unfolding of everyday life
@@ -48,4 +48,5 @@ published: true
 - bamako - 2006 - abderrahmane sissako
 - sitrep - 2025 - blair barnes
 - la commune (paris, 1871) - 2000 - peter watkins 
+- harun faroki
 

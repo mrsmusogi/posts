@@ -31,4 +31,6 @@ published: true
 - empty metal - 2018 - adam khalil, bayley sweitzer 
 - serpico - 1973 - sydney lumet
 - dahomey - 2024 - mati diop
--  some kind of heaven - 2020 - lance oppenheim
+- some kind of heaven - 2020 - lance oppenheim
+- burning an illusion - 1981 - menelik shabazz
+- pressure - 1972 - horace ové

@@ -3,7 +3,7 @@ category: Logs
 tags: []
 title: housing
 date: 2026-10-21
-published: false
+published: true
 ---
 ## housing, regeneration & gentrification
 
@@ -11,7 +11,8 @@ published: false
 - changing urban landscapes
 - privatisation of public space and the impact on social relations
 - promises of comfort, security, ensured returns on investment
-- mortgages and their capacity to discipline workers
+- mortgages as a means of disciplining workers
+- urban and rural infrastructure that impacts housing
 #### books and articles:
 - times square red, times square blue - samuel r. delany
 - abolish landlords - nick bano
