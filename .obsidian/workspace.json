@@ -11,10 +11,15 @@
             "id": "1e88ec4c3c32a62b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Logs/watchlist.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "watchlist"
             }
           }
         ]
